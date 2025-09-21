@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Rich Text Editor Styles */
+.job-description-content {
+  line-height: 1.6;
+}
+
+.job-description-content h1 {
+  font-size: 1.5em;
+  font-weight: 600;
+  margin-bottom: 0.5em;
+  color: #1f2937;
+}
+
+.job-description-content h2 {
+  font-size: 1.25em;
+  font-weight: 600;
+  margin-bottom: 0.5em;
+  color: #1f2937;
+}
+
+.job-description-content h3 {
+  font-size: 1.125em;
+  font-weight: 600;
+  margin-bottom: 0.5em;
+  color: #1f2937;
+}
+
+.job-description-content ul,
+.job-description-content ol {
+  margin-bottom: 1em;
+  padding-left: 1.5em;
+}
+
+.job-description-content li {
+  margin-bottom: 0.25em;
+}
+
+.job-description-content p {
+  margin-bottom: 0.75em;
+}
+
+.job-description-content a {
+  color: #3b82f6;
+  text-decoration: underline;
+}
+
+.job-description-content strong {
+  font-weight: 600;
+}
+
+.job-description-content em {
+  font-style: italic;
+}
+
+.job-description-content u {
+  text-decoration: underline;
+}
+
+.job-description-content s {
+  text-decoration: line-through;
+}
